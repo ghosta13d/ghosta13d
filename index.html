@@ -18,7 +18,10 @@
   <header>
    <h1>Ghost Store</h1> 
    <p>متجر ألعاب مجانية</p>
-   <input type="search" id="search" epic games.com="ابحث عن لعبة">
+   <form action="https://store.epicgames.com/en-US/browse" method="get" target="_blank">
+  <input type="search" id="search" name="q" placeholder="ابحث عن لعبة">
+  <button type="submit">ابحث</button>
+</form>
   <p><a id="more" style="color:white" target="_blank" hidden>اضغط هنا متتكسفش</a></p>
   </header>
 <section id="games" class="cards">
