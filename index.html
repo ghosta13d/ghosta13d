@@ -18,11 +18,7 @@
   <header>
    <h1>Ghost Store</h1> 
    <p>متجر ألعاب مجانية</p>
-   
- <form action="https://www.google.com/search">
-  <input type="search" name="q" placeholder="البحث" required
-         style="margin-top:15px; padding:12px 20px; width:280px; max-width:80%; border-radius:30px; border:1px solid #ccc; font-size:16px;">
-</form>
+   <input type="search" id="search" placeholder="ابحث عن لعبة">
   </header>
 <section id="games" class="cards">
   <div class="card">
@@ -39,8 +35,27 @@
     <h2>Xonotic</h2>
     <p>لعبة أكشن.</p>
     <a href="https://xonotic.org">تحميل</a>
+   <div class="card">
+    <h2>Sky: Children of the Light</h2>
+    <p>لعبة مغامرات.</p>
+    <a href="https://www.thatskygame.com">تحميل</a>
+   <div class="card">
+    <h2>Stumble Guys</h2>
+    <p>لعبة سباقات وتحديات.</p>
+    <a href="https://www.stumbleguys.com">تحميل</a>
   </div>
+
 </section>
-</h2></body>
+   </h2>
+   <script>
+  document.getElementById('search').addEventListener('input', function () {
+    var word = this.value.toLowerCase();
+    document.querySelectorAll('.card').forEach(function (card) {
+      var name = card.querySelector('h2').textContent.toLowerCase();
+      card.style.display = name.includes(word) ? '' : 'none';
+    });
+  });
+</script>
+   </body>
 </html>
 
