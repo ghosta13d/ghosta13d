@@ -19,6 +19,7 @@
    <h1>Ghost Store</h1> 
    <p>متجر ألعاب مجانية</p>
    <input type="search" id="search" placeholder="ابحث عن لعبة">
+  <p><a id="more" style="color:white" target="_blank" hidden>دوّر عليها في Google Play</a></p>
   </header>
 <section id="games" class="cards">
   <div class="card">
@@ -47,13 +48,18 @@
 
 </section>
    </h2>
-   <script>
+  <script>
   document.getElementById('search').addEventListener('input', function () {
     var word = this.value.toLowerCase();
+    var found = false;
     document.querySelectorAll('.card').forEach(function (card) {
-      var name = card.querySelector('h2').textContent.toLowerCase();
-      card.style.display = name.includes(word) ? '' : 'none';
+      var match = card.querySelector('h2').textContent.toLowerCase().includes(word);
+      card.style.display = match ? '' : 'none';
+      if (match) found = true;
     });
+    var more = document.getElementById('more');
+    more.href = 'https://play.google.com/store/search?c=apps&q=' + encodeURIComponent(this.value);
+    more.hidden = found;
   });
 </script>
    </body>
