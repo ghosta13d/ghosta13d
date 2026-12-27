@@ -32,6 +32,27 @@
     <button type="submit" formaction="https://store.epicgames.com/browse">PC</button>
   </div>
 </form>
+    <style>
+  .games { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; padding:12px }
+  .games a { text-decoration:none; color:inherit; text-align:center }
+  .games img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px }
+  @media (max-width:600px) { .games { grid-template-columns:1fr } }
+</style>
+
+<div class="games">
+  <a href="https://store.epicgames.com/p/fortnite">
+    <img src="download1.webp" alt="Fortnite">
+    <p>Fortnite - PC</p>
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.tencent.ig">
+    <img src="download2.webp" alt="PUBG Mobile">
+    <p>PUBG Mobile - أندرويد</p>
+  </a>
+  <a href="https://apps.apple.com/eg/app/brawl-stars/id1229016807">
+    <img src="download3.webp" alt="Brawl Stars">
+    <p>Brawl Stars - iOS</p>
+  </a>
+</div>
   <p><a id="more" style="color:white" target="_blank" hidden>اضغط هنا متتكسفش</a></p>
   </header>
     <a href="https://xonotic.org">تحميل</a>
