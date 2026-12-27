@@ -34,32 +34,27 @@
 </form>
   <p><a id="more" style="color:white" target="_blank" hidden>اضغط هنا متتكسفش</a></p>
   </header>
-<section id="games" class="cards">
-  <div class="card">
-    <h2>SuperTuxKart</h2>
-    <p>لعبة سباقات.</p>
-    <a href="https://supertuxkart.net">تحميل</a>
-  </div>
-  <div class="card">
-    <h2>0 A.D.</h2>
-    <p>لعبة استراتيجية.</p>
-    <a href="https://play0ad.com">تحميل</a>
-  </div>
-  <div class="card">
-    <h2>Xonotic</h2>
-    <p>لعبة أكشن.</p>
     <a href="https://xonotic.org">تحميل</a>
-   <div class="card">
-    <h2>Sky: Children of the Light</h2>
-    <p>لعبة مغامرات.</p>
-    <a href="https://www.thatskygame.com">تحميل</a>
-   <div class="card">
-    <h2>Stumble Guys</h2>
-    <p>لعبة سباقات وتحديات.</p>
-    <a href="https://www.stumbleguys.com">تحميل</a>
-  </div>
+ <style>
+  .games { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; padding:12px }
+  .games a { text-decoration:none; color:inherit; text-align:center }
+  .games img { width:100%; aspect-ratio:3/4; object-fit:cover; border-radius:10px }
+</style>
 
-</section>
+<div class="games">
+  <a href="https://store.epicgames.com/p/fortnite">
+    <img src="game1.jpg" alt="Fortnite">
+    <p>Fortnite - PC</p>
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.tencent.ig">
+    <img src="game2.jpg" alt="PUBG Mobile">
+    <p>PUBG Mobile - أندرويد</p>
+  </a>
+  <a href="https://apps.apple.com/eg/app/brawl-stars/id1229016807">
+    <img src="game3.jpg" alt="Brawl Stars">
+    <p>Brawl Stars - iOS</p>
+  </a>
+</div>
    </h2>
   <script>
   document.getElementById('search').addEventListener('input', function () {
